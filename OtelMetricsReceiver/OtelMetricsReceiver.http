@@ -1,0 +1,6 @@
+@OtelMetricsReceiver_HostAddress = http://localhost:5112
+
+GET {{OtelMetricsReceiver_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
